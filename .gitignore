@@ -1,0 +1,11 @@
+target/
+bin/
+.continuum/
+plugins/opencode/node_modules/
+*.exe
+*.pdb
+*.log
+*.bak*
+.env
+*api-key*
+*token*.txt

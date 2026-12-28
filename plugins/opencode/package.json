@@ -1,0 +1,9 @@
+{
+  "name": "opencode-continuum-plugin",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "@opencode/plugin": "^2.6.7"
+  }
+}
